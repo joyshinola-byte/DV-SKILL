@@ -27,7 +27,6 @@ This project focuses on understanding, exploring, cleaning and preparing the Aut
 
 Automobile Dataset – Kaggle
 
-https://www.kaggle.com/datasets/toramky/automobile-dataset
 
 **Expected Outcome**
 
